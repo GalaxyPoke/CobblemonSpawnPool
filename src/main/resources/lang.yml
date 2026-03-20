@@ -1,0 +1,105 @@
+# ============================================
+# CobbleSpawnPool - 多语言配置文件
+# ============================================
+# 支持 & 颜色代码
+
+# GUI相关
+gui:
+  title: "&6&l✦ 宝可梦刷新池 ✦"
+  detail-title: "&6&l✦ {species} &7详情"
+
+# 消息
+messages:
+  no-permission: "&c你没有权限执行此操作!"
+  reload-success: "&aCobbleSpawnPool 配置已重载"
+  pokemon-not-found: "&c该宝可梦已不存在!"
+  pokemon-other-world: "&c该宝可梦在其他世界!"
+  pokemon-too-far: "&c该宝可梦距离太远! (距离: {distance}m)"
+  battle-success: "&a成功发起对战!"
+  battle-failed: "&c对战发起失败!"
+  battle-error: "&c对战发起出错: {error}"
+  battle-cooldown: "&c对战冷却中! 剩余 &f{seconds} &c秒"
+  battle-dead: "&c你已死亡，无法对战!"
+  battle-in-progress: "&c你已经在对战中了!"
+  no-usable-pokemon: "&c你没有可用的宝可梦!"
+  teleport-start: "&e传送中... 请等待 &f{seconds} &e秒"
+  teleport-title: "&6&l传送中"
+  teleport-subtitle: "&e前往宝可梦位置..."
+  teleport-no-permission: "&c你没有权限传送到宝可梦位置!"
+  teleport-pending: "&c你已有一个传送正在进行中!"
+  pokemon-despawned: "&c该宝可梦已消失!"
+  battle-fallback: "&c对战发起失败! 请尝试走到宝可梦身边手动按R键对战"
+
+  # 范围调整
+  range-max-reached: "&c已达最大检测范围 ({max}格)"
+  range-min-reached: "&c已达最小检测范围 ({min}格)"
+  range-expanded: "&a检测范围已扩大到 &e{range}格"
+  range-expanded-cost: "&a检测范围已扩大到 &e{range}格 &7(-{cost})"
+  range-shrunk: "&a检测范围已缩小到 &e{range}格"
+  range-shrunk-refund: "&a检测范围已缩小到 &e{range}格 &7(+{refund})"
+  range-no-money: "&c余额不足! 扩大范围需要 {cost}"
+  range-withdraw-failed: "&c扣费失败!"
+
+  # 筛选和排序
+  filter-changed: "&7筛选模式已切换为: {mode}"
+  sort-changed: "&7排序已切换为: &e{mode}"
+
+# 筛选模式名称
+filter-names:
+  all: "&f全部"
+  shiny: "&e仅闪光"
+  legendary: "&d仅传说"
+  nearby: "&a附近"
+
+# 排序模式名称
+sort-names:
+  time: "时间"
+  level: "等级"
+  distance: "距离"
+  rarity: "稀有度"
+
+# 世界名翻译
+world-names:
+  world: "主世界"
+  world_nether: "下界"
+  world_the_end: "末地"
+
+# 性别翻译
+gender-names:
+  MALE: "♂ 雄性"
+  FEMALE: "♀ 雌性"
+  GENDERLESS: "无性别"
+
+# 详情页
+detail:
+  basic-info: "&f&l基本信息"
+  iv-title: "&b&lIV 个体值"
+  ev-title: "&a&lEV 努力值"
+  moves-title: "&d&l招式"
+  location-title: "&e&l位置信息"
+  distance-title: "&e&l距离信息"
+  back-button: "&a&l◀ 返回列表"
+  battle-button: "&c&l⚔ 发起对战"
+  stat-hp: "HP"
+  stat-attack: "攻击"
+  stat-defence: "防御"
+  stat-special-attack: "特攻"
+  stat-special-defence: "特防"
+  stat-speed: "速度"
+  stat-total: "合计"
+  no-data: "暂无数据"
+  no-moves: "暂无招式数据"
+  other-world: "其他世界"
+  shiny-tag: "&6✦ 闪光宝可梦!"
+  legendary-tag: "&5✦ 传说宝可梦!"
+
+# 宝可梦物品提示
+pokemon-lore:
+  click-battle: "&a▶ 左键点击发起对战"
+  click-detail: "&b▶ 右键查看详情"
+
+# 时间格式
+time:
+  seconds-ago: "{value}秒前"
+  minutes-ago: "{value}分钟前"
+  hours-ago: "{value}小时前"

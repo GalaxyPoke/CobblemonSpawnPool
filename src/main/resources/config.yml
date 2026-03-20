@@ -1,0 +1,99 @@
+# ============================================
+# CobbleSpawnPool - 宝可梦刷新池配置文件
+# ============================================
+
+# 数据库配置
+database:
+  # 数据库类型: sqlite 或 mysql
+  type: sqlite
+  sqlite:
+    file: data.db
+  mysql:
+    host: localhost
+    port: 3306
+    database: cobblespawnpool
+    username: root
+    password: ""
+    # 连接池大小
+    pool-size: 10
+    # 连接池最小空闲连接数
+    min-idle: 2
+    # 连接最大存活时间(毫秒)
+    max-lifetime: 1800000
+
+# 刷新追踪配置
+spawn:
+  # 最大追踪数量 (超过后自动清理最早的记录)
+  max-tracked: 200
+  # 清理检查间隔 (秒)
+  cleanup-interval: 30
+  # 自动移除超时时间 (秒, 超过此时间未被击败的记录自动清理)
+  auto-remove-after: 600
+  # 是否记录刷新历史到数据库
+  log-history: true
+  # 是否追踪闪光宝可梦
+  track-shiny: true
+  # 是否追踪传说宝可梦
+  track-legendary: true
+
+# 对战配置
+battle:
+  # 是否传送玩家到宝可梦位置
+  teleport-to-pokemon: true
+  # 最大传送距离 (超过此距离不允许传送, -1为无限)
+  max-teleport-distance: 500
+  # 对战冷却时间 (秒)
+  cooldown: 10
+  # 传送前延迟 (秒, 0为立即传送)
+  teleport-delay: 3
+  # 传送时是否显示标题
+  show-teleport-title: true
+
+# 检测范围配置
+range:
+  # 默认检测范围 (方块/格)
+  default: 10000
+  # 最小检测范围
+  min: 100
+  # 最大检测范围
+  max: 100000
+  # 每次调整的步长
+  step: 500
+  # 每次扩大范围的花费 (Vault经济, 0=免费)
+  expand-cost: 100.0
+  # 每次缩小范围是否退还花费
+  shrink-refund: false
+
+# GUI配置
+gui:
+  # GUI标题 (支持颜色代码)
+  title: "&6&l✦ 宝可梦刷新池 ✦"
+  # 行数 (1-6)
+  rows: 6
+  # 自动刷新
+  auto-refresh: true
+  # 自动刷新间隔 (tick, 20tick = 1秒)
+  refresh-interval: 40
+  # 每页显示数量 (由布局自动计算, 此项仅为上限)
+  items-per-page: 28
+
+# 黑名单/白名单 (英文名, 不区分大小写)
+filter:
+  blacklist:
+    enabled: false
+    species:
+      - "magikarp"
+  whitelist:
+    enabled: false
+    species: []
+
+# 权限配置
+permission:
+  # 使用GUI的权限
+  use: "cobblespawnpool.use"
+  # 管理员权限 (重载配置等)
+  admin: "cobblespawnpool.admin"
+  # 对战权限
+  battle: "cobblespawnpool.battle"
+  # 传送权限
+  teleport: "cobblespawnpool.teleport"

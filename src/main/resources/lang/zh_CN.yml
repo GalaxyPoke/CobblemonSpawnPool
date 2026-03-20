@@ -1,0 +1,57 @@
+# CobbleSpawnPool 中文语言文件
+
+prefix: "&8[&6刷新池&8] "
+
+command:
+  help:
+    - "&6&l======= 宝可梦刷新池 ======="
+    - "&e/spawnpool &7- 打开刷新池界面"
+    - "&e/spawnpool list &7- 在聊天栏查看刷新列表"
+    - "&e/spawnpool reload &7- 重载配置文件"
+    - "&e/spawnpool clear &7- 清空刷新池追踪"
+    - "&e/spawnpool stats &7- 查看统计信息"
+    - "&6&l=========================="
+  reload-success: "&a配置文件已成功重载!"
+  reload-fail: "&c配置文件重载失败: {reason}"
+  clear-success: "&a已清空所有刷新追踪记录!"
+  no-permission: "&c你没有权限执行此命令!"
+  player-only: "&c此命令只能由玩家执行!"
+  stats:
+    - "&6&l===== 刷新池统计 ====="
+    - "&7当前追踪: &f{count}"
+    - "&7闪光数量: &e{shiny}"
+    - "&7传说数量: &d{legendary}"
+    - "&7今日总刷新: &f{today_total}"
+    - "&6&l===================="
+
+gui:
+  open: "&a正在打开刷新池..."
+  no-spawns: "&7当前没有可用的野生宝可梦"
+  page-info: "&7第 &f{current} &7/ &f{total} &7页"
+
+battle:
+  starting: "&a正在准备对战..."
+  teleporting: "&e传送中... 请等待 &f{seconds} &e秒"
+  teleport-title: "&6&l传送中"
+  teleport-subtitle: "&e前往宝可梦位置..."
+  success: "&a成功发起对战!"
+  fail-not-found: "&c该宝可梦已不存在!"
+  fail-too-far: "&c该宝可梦距离太远! (距离: {distance}m)"
+  fail-in-battle: "&c该宝可梦已在对战中!"
+  fail-cooldown: "&c对战冷却中! 剩余 &f{seconds} &c秒"
+  fail-no-pokemon: "&c你没有可用的宝可梦!"
+  fail-already-in-battle: "&c你已经在对战中了!"
+  fail-cannot-battle: "&c无法与该宝可梦对战!"
+
+filter:
+  all: "&f全部"
+  shiny: "&e仅闪光"
+  legendary: "&d仅传说"
+  nearby: "&a附近"
+  switched: "&7筛选模式已切换为: {mode}"
+  reset: "&7筛选已重置"
+
+database:
+  connected: "&a数据库连接成功! 类型: {type}"
+  connect-fail: "&c数据库连接失败: {reason}"
+  migration-success: "&a数据库迁移完成!"

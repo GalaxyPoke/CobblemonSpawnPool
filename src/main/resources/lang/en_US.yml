@@ -1,0 +1,57 @@
+# CobbleSpawnPool English Language File
+
+prefix: "&8[&6SpawnPool&8] "
+
+command:
+  help:
+    - "&6&l======= Pokemon Spawn Pool ======="
+    - "&e/spawnpool &7- Open spawn pool GUI"
+    - "&e/spawnpool list &7- View spawn list in chat"
+    - "&e/spawnpool reload &7- Reload configuration"
+    - "&e/spawnpool clear &7- Clear spawn tracking"
+    - "&e/spawnpool stats &7- View statistics"
+    - "&6&l================================"
+  reload-success: "&aConfiguration reloaded successfully!"
+  reload-fail: "&cConfiguration reload failed: {reason}"
+  clear-success: "&aAll spawn tracking records cleared!"
+  no-permission: "&cYou don't have permission to do this!"
+  player-only: "&cThis command can only be used by players!"
+  stats:
+    - "&6&l===== Spawn Pool Stats ====="
+    - "&7Currently Tracked: &f{count}"
+    - "&7Shiny Count: &e{shiny}"
+    - "&7Legendary Count: &d{legendary}"
+    - "&7Total Today: &f{today_total}"
+    - "&6&l=========================="
+
+gui:
+  open: "&aOpening spawn pool..."
+  no-spawns: "&7No wild Pokemon currently available"
+  page-info: "&7Page &f{current} &7/ &f{total}"
+
+battle:
+  starting: "&aPreparing for battle..."
+  teleporting: "&eTeleporting... Please wait &f{seconds} &eseconds"
+  teleport-title: "&6&lTeleporting"
+  teleport-subtitle: "&eHeading to Pokemon location..."
+  success: "&aBattle started successfully!"
+  fail-not-found: "&cThis Pokemon no longer exists!"
+  fail-too-far: "&cThis Pokemon is too far away! (Distance: {distance}m)"
+  fail-in-battle: "&cThis Pokemon is already in battle!"
+  fail-cooldown: "&cBattle cooldown! &f{seconds} &cseconds remaining"
+  fail-no-pokemon: "&cYou have no available Pokemon!"
+  fail-already-in-battle: "&cYou are already in battle!"
+  fail-cannot-battle: "&cCannot battle this Pokemon!"
+
+filter:
+  all: "&fAll"
+  shiny: "&eShiny Only"
+  legendary: "&dLegendary Only"
+  nearby: "&aNearby"
+  switched: "&7Filter mode switched to: {mode}"
+  reset: "&7Filter reset"
+
+database:
+  connected: "&aDatabase connected! Type: {type}"
+  connect-fail: "&cDatabase connection failed: {reason}"
+  migration-success: "&aDatabase migration complete!"

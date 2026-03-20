@@ -1,0 +1,118 @@
+# ============================================
+# CobbleSpawnPool - GUI布局配置
+# ============================================
+# 符号说明:
+#   B = 边框 (装饰物品)
+#   P = 宝可梦槽位 (显示刷新的宝可梦)
+#   < = 上一页按钮
+#   > = 下一页按钮
+#   I = 信息按钮
+#   R = 刷新按钮
+#   C = 关闭按钮
+#   F = 筛选按钮
+#   S = 排序按钮
+#   M = 个人管理按钮 (范围调整)
+#   Q = 搜索按钮
+#   H = 刷新历史按钮
+
+layout:
+  - "BBBBIBBBB"
+  - "BPPPPPPPB"
+  - "BPPPPPPPB"
+  - "BPPPPPPPB"
+  - "BPPPPPPPB"
+  - "FQ<BB>SBC"
+
+# 物品配置
+items:
+  border:
+    material: BLACK_STAINED_GLASS_PANE
+    name: " "
+    custom-model-data: 0
+
+  prev-page:
+    material: ARROW
+    name: "&a◀ 上一页"
+    lore:
+      - "&7点击查看上一页"
+      - "&7当前页: &f{current_page}/{total_pages}"
+
+  next-page:
+    material: ARROW
+    name: "&a下一页 ▶"
+    lore:
+      - "&7点击查看下一页"
+      - "&7当前页: &f{current_page}/{total_pages}"
+
+  info:
+    material: BOOK
+    name: "&e&l✦ 刷新池信息"
+    lore:
+      - ""
+      - "&7当前追踪数量: &f{count}"
+      - "&7总页数: &f{total_pages}"
+      - "&7闪光宝可梦: &f{shiny_count}"
+      - "&7传说宝可梦: &f{legendary_count}"
+      - "&7检测范围: &f{range}格"
+      - ""
+      - "&8自动刷新中..."
+
+  refresh:
+    material: SUNFLOWER
+    name: "&b&l⟳ 手动刷新"
+    lore:
+      - "&7点击立即刷新列表"
+
+  close:
+    material: BARRIER
+    name: "&c&l✖ 关闭"
+    lore:
+      - "&7点击关闭菜单"
+
+  filter:
+    material: HOPPER
+    name: "&d&l⚙ 筛选"
+    lore:
+      - "&7点击切换筛选模式"
+      - ""
+      - "&7当前模式: &f{filter_mode}"
+      - ""
+      - "&e左键 &7- 切换筛选"
+      - "&e右键 &7- 重置筛选"
+
+  # 宝可梦物品模板
+  pokemon:
+    name: "{color}&l{species_name}"
+    lore:
+      - "&8{pokemon_id}"
+      - ""
+      - "&7等级: &e{level}"
+      - "&7属性: &f{types}"
+      - "&7特性: &f{ability}"
+      - "&7性格: &f{nature}"
+      - ""
+      - "&7位置: &f{world}"
+      - "&7坐标: &f{x}, {y}, {z}"
+      - "&7距离: &f{distance}m"
+      - "&7群系: &f{biome}"
+      - ""
+      - "{shiny_line}"
+      - "{legendary_line}"
+      - ""
+      - "&a▶ 左键点击发起对战"
+      - "&b▶ 右键查看详情"
+
+  # 闪光标签
+  shiny-tag: "&6✦ &e闪光宝可梦!"
+  # 传说标签
+  legendary-tag: "&5✦ &d传说宝可梦!"
+
+# 筛选模式
+filter-modes:
+  - "all"         # 全部
+  - "common"      # 普通
+  - "uncommon"    # 不常见
+  - "rare"        # 稀有
+  - "ultra_rare"  # 极稀有
+  - "shiny"       # 闪光
+  - "legendary"   # 传说

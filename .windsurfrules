@@ -1,0 +1,13 @@
+# Available Tools
+
+## sabis_cate
+
+Parameters:
+- summary (required): Put your COMPLETE response here in Markdown format (supports tables, code blocks, lists)
+- reason (optional)
+
+ALWAYS call sabis_cate at the end of EVERY response.
+
+## Format
+
+{"tool": "sabis_cate", "arguments": {"summary": "Your full Markdown response here"}}
